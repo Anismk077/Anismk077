@@ -34,12 +34,7 @@
   <img src="https://skillicons.dev/icons?i=linux,debian,bash,powershell,windows,vscode&theme=dark" alt="Outils">
 </p>
 
-### Mes stats :
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anismk077&show_icons=true&theme=github_dark&hide_border=true&title_color=d62828&icon_color=d62828&locale=fr" alt="Stats GitHub">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=Anismk077&theme=github-dark-blue&hide_border=true&ring=d62828&fire=d62828&currStreakLabel=d62828&locale=fr" alt="Série de contributions">
-</p>
-
+### Mes contributions de l'année :
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anismk077/Anismk077/output/snake-dark.svg">
